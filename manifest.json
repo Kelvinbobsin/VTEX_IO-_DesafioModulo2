@@ -8,7 +8,7 @@
   "categories": [],
   "dependencies": {},
   "builders": {
-    "node": "7.x",
+    "node": "6.x",
     "docs": "0.x"
   },
   "scripts": {
@@ -19,8 +19,8 @@
     {
       "name": "outbound-access",
       "attrs": {
-        "host": "httpstat.us",
-        "path": "*"
+        "host": "pokeapi.co",
+        "path": "/api/v2/*"
       }
     },
     {
